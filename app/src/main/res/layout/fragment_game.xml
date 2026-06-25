@@ -21,6 +21,12 @@
         android:layout_height="match_parent"
         android:visibility="gone" />
 
+    <!-- 零食容器层 -->
+    <FrameLayout
+        android:id="@+id/snack_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
     <!-- 猫咪图片（居中） -->
     <ImageView
         android:id="@+id/cat_image_view"
@@ -58,6 +64,15 @@
             android:textStyle="bold" />
 
         <TextView
+            android:id="@+id/high_score_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:textColor="@color/teal_700"
+            android:visibility="gone" />
+
+        <TextView
             android:id="@+id/combo_text_view"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -65,6 +80,29 @@
             android:textSize="24sp"
             android:textColor="@color/teal_700"
             android:visibility="gone" />
+
+        <!-- 双倍积分提示 -->
+        <TextView
+            android:id="@+id/double_score_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/double_score"
+            android:textSize="18sp"
+            android:textColor="#FFD700"
+            android:textStyle="bold"
+            android:visibility="gone" />
     </LinearLayout>
+
+    <!-- 夜间模式切换按钮 -->
+    <ImageButton
+        android:id="@+id/night_mode_button"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="16dp"
+        android:background="@android:color/transparent"
+        android:src="@android:drawable/ic_menu_day"
+        android:contentDescription="@string/night_mode_toggle"
+        android:scaleType="centerInside" />
 
 </FrameLayout>

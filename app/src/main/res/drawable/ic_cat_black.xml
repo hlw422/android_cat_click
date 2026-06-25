@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- 黑酷猫身体 -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M100,180 C60,180 30,150 30,110 C30,70 60,40 100,40 C140,40 170,70 170,110 C170,150 140,180 100,180 Z" />
+    <!-- 黑酷猫头部 -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M100,120 C70,120 50,100 50,80 C50,60 70,40 100,40 C130,40 150,60 150,80 C150,100 130,120 100,120 Z" />
+    <!-- 左耳 -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M60,60 L50,30 L70,50 Z" />
+    <!-- 右耳 -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M140,60 L150,30 L130,50 Z" />
+    <!-- 墨镜左 -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M70,75 L95,75 L95,90 L70,90 Z" />
+    <!-- 墨镜右 -->
+    <path
+        android:fillColor="#1A1A1A"
+        android:pathData="M105,75 L130,75 L130,90 L105,90 Z" />
+    <!-- 墨镜桥 -->
+    <path
+        android:strokeColor="#1A1A1A"
+        android:strokeWidth="3"
+        android:pathData="M95,82 L105,82" />
+    <!-- 鼻子 -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M95,95 L100,90 L105,95 Z" />
+    <!-- 嘴巴（微笑） -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:pathData="M90,102 Q100,112 110,102" />
+    <!-- 左胡须 -->
+    <path
+        android:strokeColor="#666666"
+        android:strokeWidth="1"
+        android:pathData="M70,90 L40,85" />
+    <path
+        android:strokeColor="#666666"
+        android:strokeWidth="1"
+        android:pathData="M70,95 L40,100" />
+    <path
+        android:strokeColor="#666666"
+        android:strokeWidth="1"
+        android:pathData="M70,100 L40,115" />
+    <!-- 右胡须 -->
+    <path
+        android:strokeColor="#666666"
+        android:strokeWidth="1"
+        android:pathData="M130,90 L160,85" />
+    <path
+        android:strokeColor="#666666"
+        android:strokeWidth="1"
+        android:pathData="M130,95 L160,100" />
+    <path
+        android:strokeColor="#666666"
+        android:strokeWidth="1"
+        android:pathData="M130,100 L160,115" />
+</vector>

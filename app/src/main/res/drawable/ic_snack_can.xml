@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- 罐头主体 -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M12,14 L36,14 L36,38 L12,38 Z" />
+    <!-- 罐头顶部 -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M10,12 L38,12 L38,16 L10,16 Z" />
+    <!-- 罐头底部 -->
+    <path
+        android:fillColor="#B71C1C"
+        android:pathData="M10,36 L38,36 L38,40 L10,40 Z" />
+    <!-- 标签 -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M14,20 L34,20 L34,32 L14,32 Z" />
+    <!-- 猫咪剪影 -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M24,22 C20,22 18,24 18,27 C18,30 20,31 24,31 C28,31 30,30 30,27 C30,24 28,22 24,22 Z" />
+    <!-- 猫耳 -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M20,24 L19,20 L22,23 Z" />
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M28,24 L29,20 L26,23 Z" />
+    <!-- 拉环 -->
+    <path
+        android:strokeColor="#9E9E9E"
+        android:strokeWidth="2"
+        android:pathData="M22,10 L26,10 L26,14" />
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M22,8 C22,6 28,6 28,8 C28,10 22,10 22,8 Z" />
+</vector>

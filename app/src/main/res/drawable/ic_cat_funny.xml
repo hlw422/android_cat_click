@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- 搞笑猫身体 -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M100,180 C60,180 30,150 30,110 C30,70 60,40 100,40 C140,40 170,70 170,110 C170,150 140,180 100,180 Z" />
+    <!-- 搞笑猫头部 -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M100,120 C70,120 50,100 50,80 C50,60 70,40 100,40 C130,40 150,60 150,80 C150,100 130,120 100,120 Z" />
+    <!-- 爆炸头发丝 -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M80,42 Q75,15 90,25 Q95,10 100,20 Q105,8 110,22 Q115,12 118,28 Q125,18 122,35" />
+    <path
+        android:fillColor="#BF360C"
+        android:pathData="M75,48 Q68,22 82,30 Q88,15 95,28 Q100,12 108,25 Q112,10 116,30 Q122,20 120,38" />
+    <path
+        android:fillColor="#D84315"
+        android:pathData="M78,45 Q70,18 85,28 Q90,12 98,24 Q103,9 110,23 Q115,14 118,32 Q124,22 120,40" />
+    <!-- 左耳 -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M60,60 L50,30 L70,50 Z" />
+    <!-- 右耳 -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M140,60 L150,30 L130,50 Z" />
+    <!-- 搞笑大眼 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75,70 C75,62 85,57 92,65 C99,73 92,85 83,85 C74,85 75,78 75,70 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M125,70 C125,62 115,57 108,65 C101,73 108,85 117,85 C126,85 125,78 125,70 Z" />
+    <!-- 瞳孔（斗鸡眼） -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M88,72 C88,69 91,67 93,70 C95,73 92,76 89,76 C86,76 88,75 88,72 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M112,72 C112,69 109,67 107,70 C105,73 108,76 111,76 C114,76 112,75 112,72 Z" />
+    <!-- 鼻子 -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M95,90 L100,85 L105,90 Z" />
+    <!-- 搞笑大嘴 -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="3"
+        android:pathData="M82,98 Q100,118 118,98" />
+    <!-- 舌头 -->
+    <path
+        android:fillColor="#E91E63"
+        android:pathData="M95,105 Q100,118 105,105 Q100,112 95,105 Z" />
+    <!-- 左胡须 -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M70,92 L40,87" />
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M70,97 L40,102" />
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M70,102 L40,117" />
+    <!-- 右胡须 -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M130,92 L160,87" />
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M130,97 L160,102" />
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M130,102 L160,117" />
+</vector>

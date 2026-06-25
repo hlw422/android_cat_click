@@ -44,4 +44,19 @@
     </string>
     <string name="cat_description">可爱的猫咪</string>
     <string name="game_fragment_label">Cat Game</string>
+    <string name="night_mode_toggle">切换夜间模式</string>
+    <string name="double_score">双倍积分中!</string>
+    <string name="high_score_label">历史最高: %d</string>
+    <string name="high_combo_label">最高连击: %d</string>
+    <string name="snack_fish">小鱼干 +5</string>
+    <string name="snack_can">猫罐头 +5</string>
+    <string name="snack_treat">猫条 +5</string>
+    <string name="golden_cat_title">金色猫咪!</string>
+    <string name="golden_cat_message">双倍积分10秒!</string>
+    <string name="crit_message_1">你是顶级铲屎官!</string>
+    <string name="crit_message_2">猫咪累到想睡觉啦</string>
+    <string name="crit_message_3">奖励一根猫条!</string>
+    <string name="crit_message_4">喵星人认可了你!</string>
+    <string name="crit_message_5">传说中的撸猫大师!</string>
+    <string name="fatigue_hint">猫咪困了...休息一下</string>
 </resources>

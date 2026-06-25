@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- 幼猫身体（更小更圆） -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M100,170 C65,170 40,145 40,115 C40,85 65,60 100,60 C135,60 160,85 160,115 C160,145 135,170 100,170 Z" />
+    <!-- 幼猫头部（更大更圆） -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M100,110 C65,110 45,90 45,70 C45,50 65,35 100,35 C135,35 155,50 155,70 C155,90 135,110 100,110 Z" />
+    <!-- 左耳（更圆润） -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M65,55 L55,25 L80,48 Z" />
+    <!-- 右耳 -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M135,55 L145,25 L120,48 Z" />
+    <!-- 内耳粉红 -->
+    <path
+        android:fillColor="#FFCDD2"
+        android:pathData="M67,52 L60,32 L77,47 Z" />
+    <path
+        android:fillColor="#FFCDD2"
+        android:pathData="M133,52 L140,32 L123,47 Z" />
+    <!-- 大眼睛（可爱风） -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M82,68 C82,60 90,55 95,62 C100,69 95,80 88,80 C81,80 82,75 82,68 Z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M118,68 C118,60 110,55 105,62 C100,69 105,80 112,80 C119,80 118,75 118,68 Z" />
+    <!-- 眼睛高光 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M88,66 C88,63 91,61 93,64 C95,67 92,70 89,70 C86,70 88,69 88,66 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M112,66 C112,63 109,61 107,64 C105,67 108,70 111,70 C114,70 112,69 112,66 Z" />
+    <!-- 鼻子 -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M95,85 L100,80 L105,85 Z" />
+    <!-- 嘴巴 -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="2"
+        android:pathData="M92,90 Q100,98 108,90" />
+    <!-- 左胡须 -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M75,82 L45,77" />
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M75,87 L45,92" />
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M75,92 L45,107" />
+    <!-- 右胡须 -->
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M125,82 L155,77" />
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M125,87 L155,92" />
+    <path
+        android:strokeColor="#000000"
+        android:strokeWidth="1"
+        android:pathData="M125,92 L155,107" />
+</vector>
